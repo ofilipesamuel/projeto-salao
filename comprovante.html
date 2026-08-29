@@ -7,6 +7,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">     
 
 <link rel="stylesheet" href="css/salao.css">
+<script src="js/salao.js"></script>
 <title>Comprovante de Agendamento</title>
 
 </head>
@@ -57,9 +58,16 @@
             <button onclick="window.print()" class="botao">
                 IMPRIMIR COMPROVANTE
             </button>
-            
+
+            <button onclick="cancelarAgendamento()" class="botao cancelar">
+                CANCELAR AGENDAMENTO
+            </button>
+
             <br><br>
-            <a href="cadastro_agendamento.html" style="color: #ad1457; font-weight: bold; text-decoration: none;">← VOLTAR PARA O CADASTRO</a>
+
+            <a href="cadastro_agendamento.html" style="color: #ad1457; font-weight: bold; text-decoration: none;">
+                ← VOLTAR PARA O CADASTRO
+            </a>
         </div>
     `;
 </script>
