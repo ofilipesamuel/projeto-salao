@@ -5,8 +5,6 @@
 
 function cadastrarAgendamento() {
 
-    alert("A função cadastrarAgendamento foi executada!");
-
     // Recupera os dados digitados no formulário
     let nome = document.getElementById("nome").value;
 
