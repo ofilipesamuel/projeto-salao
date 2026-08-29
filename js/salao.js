@@ -25,6 +25,11 @@ function cadastrarAgendamento() {
 	   os dois elementos serão armazenado na variável "serviços".
 	*/
     let servicos = document.querySelectorAll(".serv:checked");
+	// Verifica se pelo menos um serviço foi selecionado
+	if (servicos.length === 0) {
+    	alert("Selecione pelo menos um serviço.");
+    	return;
+	}
     // ----------------------------------------------------------
     // CRIA UMA LISTA VAZIA PARA ARMAZENAR OS SERVIÇOS ESCOLHIDOS
 	// ----------------------------------------------------------
