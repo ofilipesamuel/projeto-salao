@@ -168,7 +168,18 @@ legend { /* Título do formulário */
     color: #ad1457; /* Cor */
     margin-top: 0; /* Remove margem */
 }
+/* ================================
+   BOTÃO DE CANCELAMENTO
+   ================================ */
 
+.cancelar {
+    background: #b71c1c;
+    margin-left: 10px;
+}
+
+.cancelar:hover {
+    background: #7f0000;
+}
 
 
 
