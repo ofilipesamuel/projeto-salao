@@ -91,3 +91,32 @@ function cadastrarAgendamento() {
     window.location.href = "comprovante.html";
     // Redireciona para a página do comprovante
 }
+	// =========================================================
+	// FUNÇÃO PARA CANCELAR O AGENDAMENTO
+	// =========================================================
+
+function cancelarAgendamento() {
+
+    // Confirma se o usuário realmente deseja cancelar
+    let confirmar = confirm("Tem certeza que deseja cancelar o agendamento?");
+
+    // Se o usuário clicar em "Cancelar" na confirmação,
+    // a função termina aqui.
+    if (!confirmar) {
+        return;
+    }
+
+    // Remove os dados do agendamento do LocalStorage
+    localStorage.removeItem("nomeCliente");
+    localStorage.removeItem("profissional");
+    localStorage.removeItem("sexoCliente");
+    localStorage.removeItem("listaServicos");
+    localStorage.removeItem("data");
+    localStorage.removeItem("horario");
+
+    // Mostra uma mensagem para o usuário
+    alert("Agendamento cancelado com sucesso!");
+
+    // Volta para a página de cadastro
+    window.location.href = "cadastro_agendamento.html";
+}
